@@ -1,5 +1,8 @@
 # git-persona
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 Manage multiple git identities (work/personal/freelance). Auto-switch based on repo remote URL patterns.
 
 ## Installation
